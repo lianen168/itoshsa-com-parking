@@ -3,111 +3,416 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Premium 7-letter domain ITOSHSA.COM for sale. Unlock the mystery behind Satoshi Nakamoto's true identity.">
-    <title>ITOSHSA.COM - For Sale</title>
+    <meta name="description" content="ITOSHSA.com - The Anagram of Origin. A premium domain exploring the Satoshi Nakamoto mystery, Bitcoin genetics, and the future of decentralized identity.">
+    <meta name="keywords" content="itoshsa, satoshi nakamoto, bitcoin mystery, crypto domain, genesis block, blockchain history, digital scarcity">
+    <meta name="author" content="ITOSHSA Ventures">
+    <meta property="og:title" content="ITOSHSA.com | The Satoshi Anagram">
+    <meta property="og:description" content="Decipher the code. Own the legend. $3,690.">
+    <meta property="og:url" content="https://itoshsa.com">
+    <title>ITOSHSA.com | The Satoshi Mystery & Crypto Origins</title>
+    
     <style>
-        body {
+        :root {
+            --matrix-green: #0f0;
+            --terminal-amber: #ffb000;
+            --void-black: #050505;
+            --code-gray: #333;
+            --glitch-red: #ff003c;
+            --glitch-blue: #00f3ff;
+        }
+
+        * {
             margin: 0;
             padding: 0;
-            font-family: 'Courier New', monospace;
-            background: #000;
-            color: #0f0;
-            text-align: center;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            background-color: var(--void-black);
+            color: #e0e0e0;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* --- BACKGROUND: BINARY RAIN --- */
+        .binary-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -1;
+            background: linear-gradient(180deg, rgba(0, 20, 0, 0.9), #000);
             overflow: hidden;
         }
-        .container {
-            max-width: 900px;
-            margin: 80px auto;
-            padding: 40px;
-            background: rgba(0, 20, 0, 0.9);
-            border: 1px solid #0f0;
-            box-shadow: 0 0 20px #0f0;
-        }
-        h1 {
-            font-size: 4em;
-            letter-spacing: 10px;
-            text-transform: uppercase;
-            margin-bottom: 20px;
-            text-shadow: 0 0 10px #0f0;
-        }
-        h2 {
-            font-size: 1.8em;
-            margin: 30px 0;
-            color: #0a0;
-        }
-        p {
-            font-size: 1.2em;
-            line-height: 1.8;
-            margin: 20px auto;
-            max-width: 700px;
-        }
-        .price {
-            font-size: 2.5em;
-            color: #ff0;
-            margin: 40px 0;
-            text-shadow: 0 0 15px #ff0;
-        }
-        .installment {
-            font-size: 1.4em;
-            color: #0ff;
-            margin: 20px 0;
-        }
-        .contact {
-            font-size: 1.6em;
-            margin: 50px 0;
-        }
-        .email {
-            color: #ff0;
-            text-decoration: none;
-            border-bottom: 2px dotted #ff0;
-        }
-        .footer {
-            margin-top: 100px;
-            font-size: 0.9em;
-            color: #060;
-        }
-        .matrix {
-            position: fixed;
-            top: 0;
+        
+        .binary-bg::before {
+            content: "10101101 00110101 11010010 SATOSHI 10010100 01010101 11100010 BLOCKCHAIN 10101010";
+            position: absolute;
+            top: -50%;
             left: 0;
             width: 100%;
-            height: 100%;
-            pointer-events: none;
-            opacity: 0.1;
-            background: repeating-linear-gradient(0deg, #000, #000 1px, transparent 1px, transparent 2px);
-            animation: rain 10s linear infinite;
+            height: 200%;
+            color: rgba(0, 255, 0, 0.05);
+            font-size: 20px;
+            word-break: break-all;
+            animation: scrollData 60s linear infinite;
         }
-        @keyframes rain {
-            0% { background-position: 0 0; }
-            100% { background-position: 0 100%; }
+
+        @keyframes scrollData {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-50%); }
         }
+
+        /* --- HEADER --- */
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--code-gray);
+            background: rgba(0,0,0,0.8);
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+            backdrop-filter: blur(5px);
+        }
+
+        .logo-container {
+            font-size: 2.5rem;
+            font-weight: 700;
+            cursor: pointer;
+            letter-spacing: 2px;
+        }
+
+        /* FONT EFFECT 1: ITOSHSA (The Glitch/Decryption) */
+        .itoshsa-text {
+            color: #fff;
+            position: relative;
+            display: inline-block;
+        }
+
+        .itoshsa-text::before, .itoshsa-text::after {
+            content: 'ITOSHSA';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--void-black);
+        }
+
+        .itoshsa-text::before {
+            left: 2px;
+            text-shadow: -1px 0 var(--glitch-red);
+            clip: rect(24px, 550px, 90px, 0);
+            animation: glitch-anim 3s infinite linear alternate-reverse;
+        }
+        .itoshsa-text::after {
+            left: -2px;
+            text-shadow: -1px 0 var(--glitch-blue);
+            clip: rect(85px, 550px, 140px, 0);
+            animation: glitch-anim 2s infinite linear alternate-reverse;
+        }
+
+        @keyframes glitch-anim {
+            0% { clip: rect(10px, 9999px, 30px, 0); }
+            20% { clip: rect(80px, 9999px, 100px, 0); }
+            40% { clip: rect(30px, 9999px, 60px, 0); }
+            60% { clip: rect(50px, 9999px, 80px, 0); }
+            80% { clip: rect(20px, 9999px, 50px, 0); }
+            100% { clip: rect(70px, 9999px, 90px, 0); }
+        }
+
+        /* FONT EFFECT 2: .COM (The Terminal Pulse) */
+        .dot-com {
+            font-size: 1.2rem;
+            color: var(--matrix-green);
+            animation: terminalBlink 1s step-end infinite;
+            vertical-align: top;
+            margin-left: 5px;
+        }
+
+        @keyframes terminalBlink {
+            0%, 100% { opacity: 1; text-shadow: 0 0 10px var(--matrix-green); }
+            50% { opacity: 0; }
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 120px 20px 20px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 4rem);
+            color: #fff;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+
+        .anagram-clue {
+            font-size: 1.5rem;
+            color: var(--terminal-amber);
+            margin-bottom: 2rem;
+            letter-spacing: 5px;
+            border: 1px dashed var(--terminal-amber);
+            padding: 10px 20px;
+        }
+
+        .hero p { max-width: 600px; color: #888; font-size: 1.1rem; }
+
+        /* --- 7 AREAS GRID --- */
+        .grid-section { padding: 5rem 10%; }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            color: var(--matrix-green);
+            text-transform: uppercase;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: rgba(10, 20, 10, 0.5);
+            border: 1px solid #333;
+            padding: 2rem;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .card:hover {
+            border-color: var(--matrix-green);
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .card-number {
+            font-size: 3rem;
+            position: absolute;
+            top: 0px;
+            right: 15px;
+            color: rgba(255, 255, 255, 0.05);
+            font-weight: bold;
+        }
+
+        .card h3 { color: #fff; margin-bottom: 1rem; font-size: 1.2rem; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .card p { font-size: 0.9rem; color: #aaa; }
+
+        /* --- PRICING --- */
+        .pricing-section {
+            padding: 5rem 5%;
+            text-align: center;
+            border-top: 1px solid #333;
+            background: linear-gradient(180deg, #000, #111);
+        }
+
+        .price {
+            font-size: 4rem;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+        }
+
+        .installments {
+            display: inline-block;
+            margin-bottom: 2rem;
+            padding: 5px 15px;
+            background: rgba(0, 255, 0, 0.1);
+            color: var(--matrix-green);
+            font-size: 1rem;
+            border-radius: 4px;
+        }
+
+        /* --- BUTTONS --- */
+        .cta-btn {
+            display: inline-block;
+            background-color: #fff;
+            color: #000;
+            padding: 1.2rem 3rem;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: var(--matrix-green);
+            box-shadow: 0 0 30px var(--matrix-green);
+            transform: scale(1.05);
+        }
+
+        .contact-btn {
+            background: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+        }
+        .contact-btn:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 3rem;
+            text-align: center;
+            border-top: 1px solid #222;
+            color: #555;
+            font-size: 0.8rem;
+        }
+
+        /* Toast */
+        #toast {
+            visibility: hidden;
+            min-width: 280px;
+            background-color: #000;
+            color: var(--matrix-green);
+            border: 1px solid var(--matrix-green);
+            text-align: center;
+            padding: 16px;
+            position: fixed;
+            z-index: 1000;
+            left: 50%;
+            bottom: 30px;
+            transform: translateX(-50%);
+            font-family: 'Courier New', monospace;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.3);
+        }
+        #toast.show { visibility: visible; animation: fadein 0.5s, fadeout 0.5s 2.5s; }
+
+        @keyframes fadein { from {bottom: 0; opacity: 0;} to {bottom: 30px; opacity: 1;} }
+        @keyframes fadeout { from {bottom: 30px; opacity: 1;} to {bottom: 0; opacity: 0;} }
+
     </style>
 </head>
 <body>
-    <div class="matrix"></div>
-    <div class="container">
-        <h1>ITOSHSA.COM</h1>
-        <h2>7 Letters. One Secret.</h2>
-        
-        <p>In the shadows of the blockchain, whispers persist...</p>
-        <p>Satoshi Nakamoto — the enigmatic creator of Bitcoin — may not be a person, but a code.</p>
-        <p>Samsung + Toshiba reversed. A hidden signature in the genesis block.</p>
-        <p>ITOSHSA.COM holds the key to exploring one of crypto's greatest mysteries.</p>
-        
-        <div class="price">$4,200 USD</div>
-        <div class="installment">or 6 monthly installments of $700</div>
-        
-        <div class="contact">
-            Interested in owning this piece of crypto history?<br>
-            Contact: <a href="mailto:joshua369x@gmail.com" class="email">joshua369x@gmail.com</a>
+
+    <!-- Background -->
+    <div class="binary-bg"></div>
+
+    <header>
+        <div class="logo-container">
+            <!-- Dynamic Font Effect 1: Glitch -->
+            <span class="itoshsa-text">ITOSHSA</span>
+            <!-- Dynamic Font Effect 2: Terminal Blink -->
+            <span class="dot-com">.COM</span>
         </div>
-        
-        <p>Secure this premium domain before the truth surfaces.</p>
-        
-        <div class="footer">
-            This domain is privately held and offered for sale.<br>
-            All inquiries will be treated with absolute discretion.
-        </div>
-    </div>
+        <a href="#acquire" style="color:#fff; text-decoration:none; font-size:0.9rem; border:1px solid #fff; padding:5px 15px;">DECRYPT</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="anagram-clue">I.T.O.S.H.S.A = S.A.T.O.S.H.I</div>
+            <h1>The Code Is The Law</h1>
+            <p>
+                The unsolved mystery of the 21st century. <br>
+                Own the anagram of the creator.
+            </p>
+        </section>
+
+        <!-- 7 Areas of the Satoshi Mystery -->
+        <section class="grid-section">
+            <h2 class="section-title">7 Layers of the Protocol</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <div class="card-number">01</div>
+                    <h3>Identity Sovereignty</h3>
+                    <p>The philosophical quest to prove (or hide) the identity of the creator through cryptography.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">02</div>
+                    <h3>The Genesis Block</h3>
+                    <p>Exploring the hidden messages embedded in Block 0 and the origins of the chain.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">03</div>
+                    <h3>Digital Scarcity</h3>
+                    <p>The mathematical enforcement of the 21 million cap and the end of inflation.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">04</div>
+                    <h3>The Lost 1 Million</h3>
+                    <p>Analysis of the dormant Patoshi wallets that have never moved a single coin.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">05</div>
+                    <h3>Byzantine Fault Tolerance</h3>
+                    <p>Solving the Generals' Problem: How to create truth in a trustless environment.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">06</div>
+                    <h3>Decentralized Governance</h3>
+                    <p>Moving beyond leaders. The future of organizations without central points of failure.</p>
+                </div>
+                <div class="card">
+                    <div class="card-number">07</div>
+                    <h3>Cryptographic Proof</h3>
+                    <p>"Don't Trust, Verify." The shift from institutional trust to mathematical verification.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="pricing-section" id="acquire">
+            <p style="color:#888; margin-bottom:1rem; letter-spacing:2px;">VALUATION</p>
+            <div class="price">$3,690 USD</div>
+            <div class="installments">10 Monthly Installments Available</div>
+            <br>
+            
+            <!-- Buy Button with Spaceship Link -->
+            <button class="cta-btn" onclick="handleBuy()">
+                INITIATE TRANSFER
+            </button>
+            <br>
+            
+            <!-- Contact Button -->
+            <button class="cta-btn contact-btn" onclick="copyEmail()">
+                CONTACT OWNER
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ITOSHSA.com. All rights reserved.</p>
+        <p style="margin-top:10px; opacity:0.5;">Vires in Numeris | Libertas in Cryptographia</p>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast">>> SYSTEM: Email Copied to Clipboard.</div>
+
+    <script>
+        // Copy Email Function
+        function copyEmail() {
+            const email = "joshua369x@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                const toast = document.getElementById("toast");
+                toast.className = "show";
+                setTimeout(function(){ toast.className = toast.className.replace("show", ""); }, 3000);
+            }).catch(err => {
+                console.error('Failed to copy: ', err);
+                prompt("Copy this email manually:", email);
+            });
+        }
+
+        // Buy Button Function
+        function handleBuy() {
+            const spaceshipUrl = "https://www.spaceship.com/s/buy/itoshsa.com/CliyezmkEQplordi";
+            window.open(spaceshipUrl, '_blank');
+        }
+
+        // Extra: Console Easter Egg
+        console.log("%c ITOSHSA.com ", "background: #000; color: #0f0; font-size: 20px; border: 1px solid #0f0;");
+        console.log("Welcome to the rabbit hole.");
+    </script>
 </body>
 </html>
